@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- Clearer WordPress.org listing: name, tags, banner and more questions answered. No code changes.
+
 ## 0.1.1
 
 - The inbox, settings and connect links open Hibira Live Chat's pages on hibira.io (hibira.io/portal/live-chat). The chat script still loads from chat.hibira.io.
