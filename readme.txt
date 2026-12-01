@@ -1,10 +1,10 @@
-=== Hibira Live Chat ===
+=== Hibira Live Chat – AI Chatbot, Shared Inbox & Translation ===
 Contributors: hibira
-Tags: live chat, chat, customer support, chatbot, help desk
+Tags: live chat, chatbot, ai chatbot, customer support, help desk
 Requires at least: 6.3
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.1.1
+Stable tag: 0.1.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -48,7 +48,7 @@ You can also define `HIBIRA_LIVECHAT_WORKSPACE` and `HIBIRA_LIVECHAT_IDENTITY_SE
 
 = Is there a free plan? =
 
-Yes. The Free plan is enough to try the chat on your site. Paid plans add more agents, more AI answers, verified visitors and more; see https://chat.hibira.io/#pricing.
+Yes. The Free plan has 2 agents, 100 conversations a month and one site, with no time limit and no card. Paid plans add more agents, more AI answers, verified visitors and more; see https://hibira.io/live-chat/pricing.
 
 = The chat does not show on my site =
 
@@ -62,6 +62,30 @@ Yes. The script tag is the same for every visitor unless you use an identity sec
 
 Add the shortcode `[hibira_live_chat label="Chat with us"]`, or `[hibira_live_chat label="Talk to sales" topic="sales"]` to mark the conversation as a sales question. A menu item or any link to `#hibira-live-chat` opens it too. Untick Chat button to hide the round button and use only your own.
 
+= Which languages does the chat speak? =
+
+The chat window and the inbox are in English, Traditional Chinese, Simplified Chinese, Japanese, Korean, Thai and Vietnamese. On plans with translation, a visitor can write in their language while your team reads and answers in yours.
+
+= Does it work with WooCommerce and my theme? =
+
+Yes. The plugin adds one script to the front end and works with any theme, page builder or WooCommerce store. Nothing is added to your database except the plugin's own settings.
+
+= Can my team answer from a phone? =
+
+Yes. The inbox works in any mobile browser, and there is a Hibira Chat app for iPhone. New messages can also notify you by email.
+
+= Can the AI answer for us? =
+
+On paid plans, the AI answers from the help articles, pages and Q&A you add, shows which entries it used, and hands the conversation to a person when it is not sure or the visitor asks for one. You can also keep it to draft replies that an agent sends.
+
+= Can I add LINE messages to the same inbox? =
+
+Yes, on paid plans. Connect a LINE Official Account in Hibira Live Chat and LINE messages arrive in the same inbox as the website chat.
+
+= Does it slow down my site? =
+
+The script is small and loads after the page. The chat only opens a live connection when a visitor opens it, so pages stay fast.
+
 == Screenshots ==
 
 1. The chat on your site, opened from a "Chat with us" button and answered in the visitor's language.
@@ -72,6 +96,9 @@ Add the shortcode `[hibira_live_chat label="Chat with us"]`, or `[hibira_live_ch
 6. Signed-in customers are verified, on phones and in dark mode too.
 
 == Changelog ==
+
+= 0.1.2 =
+* Clearer plugin description and answers to common questions. No code changes.
 
 = 0.1.1 =
 * The inbox, settings and connect links open Hibira Live Chat on hibira.io.
