@@ -6,7 +6,7 @@ Install it from WordPress.org: **[wordpress.org/plugins/hibira-live-chat](https:
 (wp-admin › Plugins › Add New › search "Hibira Live Chat").
 
 A chat bubble on every page of a WordPress site, connected to a
-[Hibira Live Chat](https://chat.hibira.io/?utm_source=github&utm_medium=readme&utm_campaign=live-chat)
+[Hibira Live Chat](https://hibira.io/live-chat?utm_source=github&utm_medium=readme&utm_campaign=live-chat)
 workspace: AI answers from the business's help articles, translation both
 ways, and one inbox for the team. For store and site owners: sign in, press
 Connect, done.
@@ -21,7 +21,7 @@ wp-admin › Live Chat › Sign in with Hibira
   ──► https://hibira.io/portal/live-chat/connect?site=<home origin>&return_to=<this page>&state=<random>&platform=wordpress
   ──► sign in, Connect: the site is added to the workspace's sites (plan limits apply)
   ──► back to wp-admin with ?hibira_workspace=ws_…&state=… (state checked against a per-user transient)
-every page ──► <script src="https://chat.hibira.io/w/v1.js" data-workspace="ws_…" async>
+every page ──► <script src="https://api.hibira.io/live-chat/w/v1.js" data-workspace="ws_…" async>
 ```
 
 - `includes/class-hibira-lc.php`: options, the connect URL, the identity

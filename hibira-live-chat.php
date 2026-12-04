@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       Hibira Live Chat
- * Plugin URI:        https://chat.hibira.io/?utm_source=wordpress&utm_medium=plugin&utm_campaign=live-chat
+ * Plugin URI:        https://hibira.io/live-chat?utm_source=wordpress&utm_medium=plugin&utm_campaign=live-chat
  * Description:       Talk to your visitors and customers from a chat bubble on every page, with AI answers from your own help articles, translation and a shared inbox on the web and on phones.
  * Version:           0.1.2
  * Requires at least: 6.3
