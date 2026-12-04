@@ -2,7 +2,7 @@
 /**
  * Settings and the small pieces of logic the widget and the settings page
  * share. Nothing here talks to Hibira: the plugin only prints the widget's
- * script tag; the chat itself runs on chat.hibira.io.
+ * script tag; the chat itself runs on api.hibira.io/live-chat.
  *
  * @package Hibira_Live_Chat
  */
@@ -13,10 +13,18 @@ class Hibira_LC {
 
 	const PREFIX = 'hibira_lc_';
 
-	/** Where Live Chat runs. The hibira_lc_host filter points it elsewhere (tests, a local server). */
+	/** Where Hibira serves Live Chat's widget; https://chat.hibira.io, its old address, keeps working. */
+	const DEFAULT_HOST = 'https://api.hibira.io/live-chat';
+
+	/** Where Live Chat's widget comes from. The hibira_lc_host filter points it elsewhere (tests, a local server). */
 	public static function host() {
-		$host = function_exists( 'apply_filters' ) ? apply_filters( 'hibira_lc_host', 'https://chat.hibira.io' ) : 'https://chat.hibira.io';
+		$host = function_exists( 'apply_filters' ) ? apply_filters( 'hibira_lc_host', self::DEFAULT_HOST ) : self::DEFAULT_HOST;
 		return rtrim( (string) $host, '/' );
+	}
+
+	/** Whether the widget comes from Hibira itself (either of its addresses). */
+	public static function hosted() {
+		return in_array( self::host(), array( self::DEFAULT_HOST, 'https://chat.hibira.io' ), true );
 	}
 
 	/**
@@ -26,9 +34,8 @@ class Hibira_LC {
 	 * segment); another host (a test or local server) keeps its own paths.
 	 */
 	public static function page( $path ) {
-		$host = self::host();
-		if ( 'https://chat.hibira.io' !== $host ) {
-			return $host . $path;
+		if ( ! self::hosted() ) {
+			return self::host() . $path;
 		}
 		if ( 0 === strpos( $path, '/portal/' ) ) {
 			$path = substr( $path, strlen( '/portal' ) );

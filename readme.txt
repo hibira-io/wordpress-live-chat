@@ -26,9 +26,9 @@ The plugin adds one small script to your pages. The chat runs on Hibira, so your
 
 == External services ==
 
-This plugin connects your site to Hibira Live Chat (https://chat.hibira.io), a hosted live chat service, which it needs to work.
+This plugin connects your site to Hibira Live Chat (https://hibira.io/live-chat), a hosted live chat service, which it needs to work.
 
-* On every page where the chat shows, the visitor's browser loads the chat script from chat.hibira.io. When the visitor opens the chat or sends a message, the messages, the page address, their IP address, their browser language and browser details are sent to Hibira Live Chat so your team can answer them.
+* On every page where the chat shows, the visitor's browser loads the chat script from api.hibira.io. When the visitor opens the chat or sends a message, the messages, the page address, their IP address, their browser language and browser details are sent to Hibira Live Chat so your team can answer them.
 * If you set an identity secret, the user ID of signed-in users, and unless you turn it off their display name and email, are added to the page so the chat can verify them. The secret itself never leaves your server.
 * Sign in with Hibira opens Hibira Live Chat (hibira.io) with your site's address and this settings page's address, so the site can be added to your workspace and you can come back here.
 

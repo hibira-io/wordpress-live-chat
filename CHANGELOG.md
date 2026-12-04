@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- The chat script loads from api.hibira.io/live-chat, Live Chat's new address (chat.hibira.io keeps working). Sites with a Content Security Policy should allow `https://api.hibira.io`. The plugin and sign-up links point to hibira.io/live-chat.
+
 ## 0.1.2
 
 - Clearer WordPress.org listing: name, tags, banner and more questions answered. No code changes.

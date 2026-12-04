@@ -216,8 +216,9 @@ class Hibira_LC_Admin {
 				echo '<button type="submit" class="button button-primary button-hero">' . esc_html__( 'Sign in with Hibira', 'hibira-live-chat' ) . '</button>';
 				echo '</form>';
 			}
-			/* translators: %s: link to chat.hibira.io */
-			echo '<p>' . sprintf( esc_html__( 'No account yet? Create a free one at %s.', 'hibira-live-chat' ), '<a href="' . esc_url( $host . '/?utm_source=wordpress&utm_medium=plugin&utm_campaign=live-chat' ) . '" target="_blank" rel="noopener">chat.hibira.io</a>' ) . '</p>';
+			$home = Hibira_LC::hosted() ? 'https://hibira.io/live-chat' : $host . '/';
+			/* translators: %s: link to Hibira Live Chat's home page */
+			echo '<p>' . sprintf( esc_html__( 'No account yet? Create a free one at %s.', 'hibira-live-chat' ), '<a href="' . esc_url( $home . '?utm_source=wordpress&utm_medium=plugin&utm_campaign=live-chat' ) . '" target="_blank" rel="noopener">hibira.io</a>' ) . '</p>';
 			echo '<details class="hibira-lc-manual"' . ( Hibira_LC::can_connect( home_url( '/' ), Hibira_LC::settings_url() ) ? '' : ' open' ) . '><summary>' . esc_html__( 'Or paste a workspace ID', 'hibira-live-chat' ) . '</summary>';
 			echo '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '">';
 			echo '<input type="hidden" name="action" value="hibira_lc_workspace">';
@@ -238,7 +239,7 @@ class Hibira_LC_Admin {
 		self::checkbox( 'enabled', 'yes', __( 'Show the chat', 'hibira-live-chat' ), __( 'Show the chat on your site', 'hibira-live-chat' ) );
 		self::checkbox( 'launcher', 'yes', __( 'Chat button', 'hibira-live-chat' ), __( 'Show the round chat button in the corner', 'hibira-live-chat' ), __( 'Untick to open the chat only from your own buttons and links (see below).', 'hibira-live-chat' ) );
 		self::checkbox( 'hide_for_staff', 'no', __( 'Your team', 'hibira-live-chat' ), __( 'Hide the chat from signed-in editors and administrators', 'hibira-live-chat' ) );
-		echo '<tr><th scope="row"><label for="hibira-lc-color">' . esc_html__( 'Colour', 'hibira-live-chat' ) . '</label></th><td><input id="hibira-lc-color" name="' . esc_attr( $p . 'color' ) . '" class="hibira-lc-color" value="' . esc_attr( Hibira_LC::opt( 'color' ) ) . '"><p class="description">' . esc_html__( 'Empty uses the colour set on chat.hibira.io.', 'hibira-live-chat' ) . '</p></td></tr>';
+		echo '<tr><th scope="row"><label for="hibira-lc-color">' . esc_html__( 'Colour', 'hibira-live-chat' ) . '</label></th><td><input id="hibira-lc-color" name="' . esc_attr( $p . 'color' ) . '" class="hibira-lc-color" value="' . esc_attr( Hibira_LC::opt( 'color' ) ) . '"><p class="description">' . esc_html__( 'Empty uses the colour set in Hibira Live Chat.', 'hibira-live-chat' ) . '</p></td></tr>';
 		$lang = Hibira_LC::opt( 'lang' );
 		echo '<tr><th scope="row"><label for="hibira-lc-lang">' . esc_html__( 'Language', 'hibira-live-chat' ) . '</label></th><td><select id="hibira-lc-lang" name="' . esc_attr( $p . 'lang' ) . '">';
 		echo '<option value=""' . selected( $lang, '', false ) . '>' . esc_html__( 'The visitor\'s browser language', 'hibira-live-chat' ) . '</option>';
