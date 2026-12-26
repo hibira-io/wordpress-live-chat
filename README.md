@@ -62,6 +62,10 @@ Release tagged `v<version>`; `release` attaches `hibira-live-chat.zip` and
 `wporg-deploy` publishes trunk, the tag and `.wordpress-org/` assets to
 WordPress.org over SVN (secret `SVN_PASSWORD`, once the plugin is approved).
 
+After testing a new WordPress release, raise `Tested up to` in `readme.txt`
+and run `wporg-deploy` by hand with **tested_up_to_only**: it changes that header
+on the published version, with no new version and no code.
+
 ## 中文摘要
 
 WordPress 的 Hibira Live Chat 外掛，給網站與商店老闆用：在後台「Live Chat」按「Sign in with Hibira」，
